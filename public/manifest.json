@@ -1,0 +1,14 @@
+{
+  "name": "Be5bc83d E6f1 41ce 97b1 1516f5f55368",
+  "description": "Be5bc83d E6f1 41ce 97b1 1516f5f55368 is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://be5bc83d-e6f1-41ce-97b1-1516f5f55368.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "Be5bc83d E6f1 41ce 97b1 1516f5f55368",
+      "description": "Be5bc83d E6f1 41ce 97b1 1516f5f55368 is a Base Mini App built with Zara.",
+      "url": "https://be5bc83d-e6f1-41ce-97b1-1516f5f55368.vistara.dev",
+      "icon": "$NEXT_PUBLIC_URL/logo.png"
+    }
+  }
+}
